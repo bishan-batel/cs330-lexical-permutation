@@ -19,9 +19,9 @@
             ninja
             cmake
             python3
-            valgrind
             gcc
-            xxd
+            # valgrind
+            # xxd
           ];
 
           buildInputs = with pkgs; [
