@@ -25,8 +25,24 @@ void run(int s) {
 
 void test0() { run(5); }
 void test1() { run(6); }
+void test2() {
+  std::vector<int> v;
 
-void (*pTests[])(void) = {test0, test1};
+  v.push_back(1);
+  v.push_back(6);
+  v.push_back(2);
+  v.push_back(5);
+  v.push_back(4);
+  v.push_back(3);
+
+  Print printer;
+
+  do {
+    printer(v);
+  } while (nextPermLexicographical(v));
+}
+
+void (*pTests[])(void) = {test0, test1, test2};
 
 #include <cstdio> //sscanf
 int main(int argc, char **argv) {

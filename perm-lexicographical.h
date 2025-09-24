@@ -2,6 +2,9 @@
 #define PERM_LEXICOGRAPHICAL_H
 #include <vector>
 
-bool nextPermLexicographical (std::vector<int> & p);
+/**
+ * @brief Permutes the given vector lexographically in place
+ */
+bool nextPermLexicographical(std::vector<int> &p);
 
 #endif
